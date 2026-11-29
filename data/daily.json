@@ -1,6 +1,6 @@
 {
   "schema_version": "aleph-t04-shared-daily-v1",
-  "generated_at": "2026-11-29T12:26:56.345Z",
+  "generated_at": "2026-11-29T22:13:39.746Z",
   "collector": "github-actions-schedule",
   "source": "Open-Meteo current.temperature_2m",
   "readings": [
@@ -599,6 +599,17 @@
       "last_fetched_at": "2026-11-29T12:26:56.172Z"
     },
     {
+      "record_id": "shared-busan.temperature_2m-2026-11-30",
+      "signal_id": "busan.temperature_2m",
+      "record_date": "2026-11-30",
+      "normalized_value": 5.3,
+      "unit": "°C",
+      "source_url": "https://api.open-meteo.com/v1/forecast?latitude=35.1796&longitude=129.0756&current=temperature_2m&timezone=Asia%2FSeoul",
+      "source_time": "2026-11-29T22:00:00.000Z",
+      "first_fetched_at": "2026-11-29T22:13:39.568Z",
+      "last_fetched_at": "2026-11-29T22:13:39.568Z"
+    },
+    {
       "record_id": "shared-daegu.temperature_2m-2026-10-07",
       "signal_id": "daegu.temperature_2m",
       "record_date": "2026-10-07",
@@ -1191,6 +1202,17 @@
       "source_time": "2026-11-29T12:15:00.000Z",
       "first_fetched_at": "2026-11-28T22:12:35.082Z",
       "last_fetched_at": "2026-11-29T12:26:56.241Z"
+    },
+    {
+      "record_id": "shared-daegu.temperature_2m-2026-11-30",
+      "signal_id": "daegu.temperature_2m",
+      "record_date": "2026-11-30",
+      "normalized_value": 1,
+      "unit": "°C",
+      "source_url": "https://api.open-meteo.com/v1/forecast?latitude=35.8714&longitude=128.6014&current=temperature_2m&timezone=Asia%2FSeoul",
+      "source_time": "2026-11-29T22:00:00.000Z",
+      "first_fetched_at": "2026-11-29T22:13:39.639Z",
+      "last_fetched_at": "2026-11-29T22:13:39.639Z"
     },
     {
       "record_id": "shared-daejeon.temperature_2m-2026-10-07",
@@ -1787,6 +1809,17 @@
       "last_fetched_at": "2026-11-29T12:26:56.276Z"
     },
     {
+      "record_id": "shared-daejeon.temperature_2m-2026-11-30",
+      "signal_id": "daejeon.temperature_2m",
+      "record_date": "2026-11-30",
+      "normalized_value": 2.5,
+      "unit": "°C",
+      "source_url": "https://api.open-meteo.com/v1/forecast?latitude=36.3504&longitude=127.3845&current=temperature_2m&timezone=Asia%2FSeoul",
+      "source_time": "2026-11-29T22:00:00.000Z",
+      "first_fetched_at": "2026-11-29T22:13:39.674Z",
+      "last_fetched_at": "2026-11-29T22:13:39.674Z"
+    },
+    {
       "record_id": "shared-gwangju.temperature_2m-2026-10-07",
       "signal_id": "gwangju.temperature_2m",
       "record_date": "2026-10-07",
@@ -2379,6 +2412,17 @@
       "source_time": "2026-11-29T12:15:00.000Z",
       "first_fetched_at": "2026-11-28T22:12:35.172Z",
       "last_fetched_at": "2026-11-29T12:26:56.310Z"
+    },
+    {
+      "record_id": "shared-gwangju.temperature_2m-2026-11-30",
+      "signal_id": "gwangju.temperature_2m",
+      "record_date": "2026-11-30",
+      "normalized_value": 5.6,
+      "unit": "°C",
+      "source_url": "https://api.open-meteo.com/v1/forecast?latitude=35.1595&longitude=126.8526&current=temperature_2m&timezone=Asia%2FSeoul",
+      "source_time": "2026-11-29T22:00:00.000Z",
+      "first_fetched_at": "2026-11-29T22:13:39.709Z",
+      "last_fetched_at": "2026-11-29T22:13:39.709Z"
     },
     {
       "record_id": "shared-incheon.temperature_2m-2026-10-07",
@@ -2975,6 +3019,17 @@
       "last_fetched_at": "2026-11-29T12:26:56.207Z"
     },
     {
+      "record_id": "shared-incheon.temperature_2m-2026-11-30",
+      "signal_id": "incheon.temperature_2m",
+      "record_date": "2026-11-30",
+      "normalized_value": 5.4,
+      "unit": "°C",
+      "source_url": "https://api.open-meteo.com/v1/forecast?latitude=37.4563&longitude=126.7052&current=temperature_2m&timezone=Asia%2FSeoul",
+      "source_time": "2026-11-29T22:00:00.000Z",
+      "first_fetched_at": "2026-11-29T22:13:39.604Z",
+      "last_fetched_at": "2026-11-29T22:13:39.604Z"
+    },
+    {
       "record_id": "shared-jeju.temperature_2m-2026-10-07",
       "signal_id": "jeju.temperature_2m",
       "record_date": "2026-10-07",
@@ -3569,6 +3624,17 @@
       "last_fetched_at": "2026-11-29T12:26:56.344Z"
     },
     {
+      "record_id": "shared-jeju.temperature_2m-2026-11-30",
+      "signal_id": "jeju.temperature_2m",
+      "record_date": "2026-11-30",
+      "normalized_value": 10.3,
+      "unit": "°C",
+      "source_url": "https://api.open-meteo.com/v1/forecast?latitude=33.4996&longitude=126.5312&current=temperature_2m&timezone=Asia%2FSeoul",
+      "source_time": "2026-11-29T22:00:00.000Z",
+      "first_fetched_at": "2026-11-29T22:13:39.745Z",
+      "last_fetched_at": "2026-11-29T22:13:39.745Z"
+    },
+    {
       "record_id": "shared-seoul.temperature_2m-2026-10-07",
       "signal_id": "seoul.temperature_2m",
       "record_date": "2026-10-07",
@@ -4161,6 +4227,17 @@
       "source_time": "2026-11-29T12:15:00.000Z",
       "first_fetched_at": "2026-11-28T22:12:34.913Z",
       "last_fetched_at": "2026-11-29T12:26:56.100Z"
+    },
+    {
+      "record_id": "shared-seoul.temperature_2m-2026-11-30",
+      "signal_id": "seoul.temperature_2m",
+      "record_date": "2026-11-30",
+      "normalized_value": 4.3,
+      "unit": "°C",
+      "source_url": "https://api.open-meteo.com/v1/forecast?latitude=37.5665&longitude=126.978&current=temperature_2m&timezone=Asia%2FSeoul",
+      "source_time": "2026-11-29T22:00:00.000Z",
+      "first_fetched_at": "2026-11-29T22:13:39.505Z",
+      "last_fetched_at": "2026-11-29T22:13:39.505Z"
     }
   ]
 }
