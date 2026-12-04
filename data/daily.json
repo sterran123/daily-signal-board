@@ -1,6 +1,6 @@
 {
   "schema_version": "aleph-t04-shared-daily-v1",
-  "generated_at": "2026-12-03T17:25:35.832Z",
+  "generated_at": "2026-12-04T04:43:56.670Z",
   "collector": "github-actions-schedule",
   "source": "Open-Meteo current.temperature_2m",
   "readings": [
@@ -624,12 +624,12 @@
       "record_id": "shared-busan.temperature_2m-2026-12-04",
       "signal_id": "busan.temperature_2m",
       "record_date": "2026-12-04",
-      "normalized_value": 7.8,
+      "normalized_value": 15.7,
       "unit": "°C",
       "source_url": "https://api.open-meteo.com/v1/forecast?latitude=35.1796&longitude=129.0756&current=temperature_2m&timezone=Asia%2FSeoul",
-      "source_time": "2026-12-03T17:15:00.000Z",
+      "source_time": "2026-12-04T04:30:00.000Z",
       "first_fetched_at": "2026-12-03T17:25:35.603Z",
-      "last_fetched_at": "2026-12-03T17:25:35.603Z"
+      "last_fetched_at": "2026-12-04T04:43:56.623Z"
     },
     {
       "record_id": "shared-daegu.temperature_2m-2026-10-07",
@@ -1251,12 +1251,12 @@
       "record_id": "shared-daegu.temperature_2m-2026-12-04",
       "signal_id": "daegu.temperature_2m",
       "record_date": "2026-12-04",
-      "normalized_value": 5.3,
+      "normalized_value": 13.4,
       "unit": "°C",
       "source_url": "https://api.open-meteo.com/v1/forecast?latitude=35.8714&longitude=128.6014&current=temperature_2m&timezone=Asia%2FSeoul",
-      "source_time": "2026-12-03T17:15:00.000Z",
+      "source_time": "2026-12-04T04:30:00.000Z",
       "first_fetched_at": "2026-12-03T17:25:35.695Z",
-      "last_fetched_at": "2026-12-03T17:25:35.695Z"
+      "last_fetched_at": "2026-12-04T04:43:56.642Z"
     },
     {
       "record_id": "shared-daejeon.temperature_2m-2026-10-07",
@@ -1878,12 +1878,12 @@
       "record_id": "shared-daejeon.temperature_2m-2026-12-04",
       "signal_id": "daejeon.temperature_2m",
       "record_date": "2026-12-04",
-      "normalized_value": 1.6,
+      "normalized_value": 10.3,
       "unit": "°C",
       "source_url": "https://api.open-meteo.com/v1/forecast?latitude=36.3504&longitude=127.3845&current=temperature_2m&timezone=Asia%2FSeoul",
-      "source_time": "2026-12-03T17:15:00.000Z",
+      "source_time": "2026-12-04T04:30:00.000Z",
       "first_fetched_at": "2026-12-03T17:25:35.740Z",
-      "last_fetched_at": "2026-12-03T17:25:35.740Z"
+      "last_fetched_at": "2026-12-04T04:43:56.651Z"
     },
     {
       "record_id": "shared-gwangju.temperature_2m-2026-10-07",
@@ -2505,12 +2505,12 @@
       "record_id": "shared-gwangju.temperature_2m-2026-12-04",
       "signal_id": "gwangju.temperature_2m",
       "record_date": "2026-12-04",
-      "normalized_value": 4,
+      "normalized_value": 11.3,
       "unit": "°C",
       "source_url": "https://api.open-meteo.com/v1/forecast?latitude=35.1595&longitude=126.8526&current=temperature_2m&timezone=Asia%2FSeoul",
-      "source_time": "2026-12-03T17:15:00.000Z",
+      "source_time": "2026-12-04T04:30:00.000Z",
       "first_fetched_at": "2026-12-03T17:25:35.785Z",
-      "last_fetched_at": "2026-12-03T17:25:35.785Z"
+      "last_fetched_at": "2026-12-04T04:43:56.660Z"
     },
     {
       "record_id": "shared-incheon.temperature_2m-2026-10-07",
@@ -3132,12 +3132,12 @@
       "record_id": "shared-incheon.temperature_2m-2026-12-04",
       "signal_id": "incheon.temperature_2m",
       "record_date": "2026-12-04",
-      "normalized_value": 1,
+      "normalized_value": 9.6,
       "unit": "°C",
       "source_url": "https://api.open-meteo.com/v1/forecast?latitude=37.4563&longitude=126.7052&current=temperature_2m&timezone=Asia%2FSeoul",
-      "source_time": "2026-12-03T17:15:00.000Z",
+      "source_time": "2026-12-04T04:30:00.000Z",
       "first_fetched_at": "2026-12-03T17:25:35.649Z",
-      "last_fetched_at": "2026-12-03T17:25:35.649Z"
+      "last_fetched_at": "2026-12-04T04:43:56.633Z"
     },
     {
       "record_id": "shared-jeju.temperature_2m-2026-10-07",
@@ -3759,12 +3759,12 @@
       "record_id": "shared-jeju.temperature_2m-2026-12-04",
       "signal_id": "jeju.temperature_2m",
       "record_date": "2026-12-04",
-      "normalized_value": 9.5,
+      "normalized_value": 13.1,
       "unit": "°C",
       "source_url": "https://api.open-meteo.com/v1/forecast?latitude=33.4996&longitude=126.5312&current=temperature_2m&timezone=Asia%2FSeoul",
-      "source_time": "2026-12-03T17:15:00.000Z",
+      "source_time": "2026-12-04T04:30:00.000Z",
       "first_fetched_at": "2026-12-03T17:25:35.831Z",
-      "last_fetched_at": "2026-12-03T17:25:35.831Z"
+      "last_fetched_at": "2026-12-04T04:43:56.670Z"
     },
     {
       "record_id": "shared-seoul.temperature_2m-2026-10-07",
@@ -4386,12 +4386,12 @@
       "record_id": "shared-seoul.temperature_2m-2026-12-04",
       "signal_id": "seoul.temperature_2m",
       "record_date": "2026-12-04",
-      "normalized_value": 1.8,
+      "normalized_value": 9.5,
       "unit": "°C",
       "source_url": "https://api.open-meteo.com/v1/forecast?latitude=37.5665&longitude=126.978&current=temperature_2m&timezone=Asia%2FSeoul",
-      "source_time": "2026-12-03T17:15:00.000Z",
+      "source_time": "2026-12-04T04:30:00.000Z",
       "first_fetched_at": "2026-12-03T17:25:35.456Z",
-      "last_fetched_at": "2026-12-03T17:25:35.456Z"
+      "last_fetched_at": "2026-12-04T04:43:56.348Z"
     }
   ]
 }
